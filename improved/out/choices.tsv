@@ -1,0 +1,17 @@
+switch	value	place in the paper
+wage_income_types	["wage"]	page 5: total earnings, all taxable earnings from employment relationships
+person_month	"sum_over_employers"	page 5: total earnings
+occupation_of_person_month	"largest_payment"	page 5: number of employees working in an occupation
+missing_occupation	"drop"	not stated
+occ_digits	4	page 4: four-digit TK-10, national version of ISCO, matched to the C-AIOE
+wage	"mean_per_employee"	page 6: 78 euros is about 2% of the average wage
+employment	"distinct_employees"	page 5
+balance	"drop_incomplete"	not stated; SDID needs a balanced panel; 6256 = 92 x 68
+rank_universe	"panel"	page 5: top and bottom 10% of occupations on the C-AIOE index
+top_quantile	0.9	page 5
+bottom_quantile	0.1	page 5
+first_month	"2019-01"	page 5
+first_post_month	"2022-12"	page 5
+last_month	"2024-08"	page 5
+bootstrap_reps	1000	page 5
+seed	1213	not stated; example seed of Clarke et al. (2023)

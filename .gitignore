@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+*.xlsx
+improved/inputs/*.csv
+improved/out/fake/
+improved/out/mutations/
+improved/out/fake_run/occupation_month_panel.csv
+improved/out/fake_run/design.csv
+improved/out/diagnostic_exposure.txt

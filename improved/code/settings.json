@@ -1,0 +1,19 @@
+{
+  "_note": "Each switch is a choice the paper leaves open; the place in the paper is given. Defaults as frozen in log/frozen.txt.",
+  "wage_income_types": {"value": ["wage"], "place": "page 5: total earnings, all taxable earnings from employment relationships"},
+  "person_month": {"value": "sum_over_employers", "place": "page 5: total earnings"},
+  "occupation_of_person_month": {"value": "largest_payment", "place": "page 5: number of employees working in an occupation"},
+  "missing_occupation": {"value": "drop", "place": "not stated"},
+  "occ_digits": {"value": 4, "place": "page 4: four-digit TK-10, national version of ISCO, matched to the C-AIOE"},
+  "wage": {"value": "mean_per_employee", "place": "page 6: 78 euros is about 2% of the average wage"},
+  "employment": {"value": "distinct_employees", "place": "page 5"},
+  "balance": {"value": "drop_incomplete", "place": "not stated; SDID needs a balanced panel; 6256 = 92 x 68"},
+  "rank_universe": {"value": "panel", "place": "page 5: top and bottom 10% of occupations on the C-AIOE index"},
+  "top_quantile": {"value": 0.9, "place": "page 5"},
+  "bottom_quantile": {"value": 0.1, "place": "page 5"},
+  "first_month": {"value": "2019-01", "place": "page 5"},
+  "first_post_month": {"value": "2022-12", "place": "page 5"},
+  "last_month": {"value": "2024-08", "place": "page 5"},
+  "bootstrap_reps": {"value": 1000, "place": "page 5"},
+  "seed": {"value": 1213, "place": "not stated; example seed of Clarke et al. (2023)"}
+}

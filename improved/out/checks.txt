@@ -1,0 +1,11 @@
+C1 Prop 99 SDID: ours -15.60383, printed -15.60383, gap 0.00000 -> passed
+C2 panel equals generator: 33968 rows ours, 33968 rows generator, 33968 matched, largest wage gap 0.0000 -> passed
+C3 groups equal generator: ours {'control': 48, 'treated': 48}, generator {'control': 48, 'treated': 48} -> passed
+C4 treatment indicator: 1008 treated occupation-months of 6528 -> passed
+C5 planted effects recovered: wage 64.645 (s.e. 21.833) against planted 78.0; employment 0.239 (s.e. 0.229) against planted 0.0 -> passed
+
+Planted errors:
+M1 wrong filter: C2 FAIL, C3 pass, C4 pass -> C2 caught it
+M2 per payment: C2 FAIL, C3 FAIL, C4 FAIL -> C2 caught it
+M3 3-digit key: C2 pass, C3 FAIL, C4 FAIL -> C3 caught it
+M4 window 2023-01: C2 pass, C3 pass, C4 FAIL -> C4 caught it
