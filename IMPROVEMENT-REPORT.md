@@ -62,3 +62,7 @@ Python 3 with pandas, numpy and openpyxl. From the folder `improved/`, with `cal
 
 ## 9. Files
 `improved/code/`: the chain, the estimator, the made-up files and the settings. `improved/test/`: the checks, with the one printed target (Proposition 99), and the planted errors. `improved/out/`: checks.txt, choices.tsv, and the estimates and groups on the made-up files. `improved/inputs/SOURCES.tsv`: the addresses of the inputs, which are not in this repository.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
