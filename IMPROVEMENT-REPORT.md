@@ -5,8 +5,8 @@
 | Study | Assessing Early Labor Market Effects of Generative AI: Evidence from Population Data |
 | Authors | Antti Kauhanen and Petri Rouvinen, 2024 (working paper); 2025 (Applied Economics Letters) |
 | Version used | ETLA Working Papers No 121, 19 November 2024, https://pub.etla.fi/ETLA-Working-Papers-121.pdf |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code of ours from the paper's description, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code of ours from the paper's description, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 6.15 dollars at API list prices: 2.95 for the searches, the code and its checks and 3.20 for the second check and this repository |
